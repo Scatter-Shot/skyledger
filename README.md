@@ -74,7 +74,7 @@ If all 800 students open CloudWise simultaneously:
 ### Run Locally
 
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPO_URL>
+git clone https://github.com/Scatter-Shot/cloudwise.git
 cd cloudwise
 npm install
 cp .env.example .env.local
@@ -135,7 +135,7 @@ Returns JSON containing `recommendation`, `costComparison` (on-demand IaaS, rese
 
 - **Live Demo:** `[PENDING DEPLOYMENT URL]`
 - **Health Endpoint:** `[PENDING DEPLOYMENT URL]/health`
-- **Public GitHub Repository:** `[PENDING GITHUB REPO URL]`
+- **Public GitHub Repository:** https://github.com/Scatter-Shot/cloudwise
 - **Demo Video (2–3 min):** `[PENDING UNLISTED YOUTUBE OR DRIVE URL]`
 
 ---
@@ -144,4 +144,4 @@ Returns JSON containing `recommendation`, `costComparison` (on-demand IaaS, rese
 
 This project is my own individual work created during the 48-hour Cloud Hackathon 2026, and I can explain every file and make a live change during the viva.
 
-- **AI Tools Used & Purpose:** Antigravity AI coding assistant used to accelerate scaffolding, TypeScript calculation engine structure, chart UI components, documentation drafting, and deployment verification. All logic, ABES Cloud rate-card formulas, and decision rules were verified against the problem specification.
+- **AI Tools Used & Purpose:** AI coding assistance used for boilerplate scaffolding, UI components, calculation engine structure, and documentation drafting. All ABES Cloud rate-card formulas, system parameters, and decision rules were verified against the problem specification.
