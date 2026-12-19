@@ -113,7 +113,7 @@ Open `http://localhost:3000`.
 #### Example: `POST /api/estimate`
 
 ```bash
-curl -X POST https://cloudwise-mu.vercel.app/api/estimate \
+curl -X POST https://skyledger-abes.vercel.app/api/estimate \
   -H "Content-Type: application/json" \
   -d '{
     "name": "CampusBites",
@@ -133,8 +133,8 @@ Returns JSON containing `recommendation`, `costComparison` (on-demand IaaS, rese
 
 ## 7. Important Links
 
-- **Live Demo:** https://cloudwise-mu.vercel.app
-- **Health Endpoint:** https://cloudwise-mu.vercel.app/health
+- **Live Demo:** https://skyledger-abes.vercel.app
+- **Health Endpoint:** https://skyledger-abes.vercel.app/health
 - **Public GitHub Repository:** https://github.com/Scatter-Shot/skyledger
 - **Demo Video (2–3 min):** `[PENDING UNLISTED YOUTUBE OR DRIVE URL]`
 
