@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic";
 
 /**
  * POST /api/estimate
- * Accepts a workload JSON payload and returns the complete CloudWise cost
+ * Accepts a workload JSON payload and returns the complete SkyLedger cost
  * breakdown, recommendation, elasticity simulation, mixed plan, and break-even data.
  */
 export async function POST(request: Request) {

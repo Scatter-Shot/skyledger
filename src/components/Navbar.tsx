@@ -25,14 +25,14 @@ export function Navbar() {
             <div className="leading-tight">
               <div className="flex items-center gap-1.5">
                 <span className="font-bold tracking-tight text-slate-900 text-base">
-                  CloudWise
+                  SkyLedger
                 </span>
                 <span className="hidden sm:inline-flex items-center rounded-md bg-blue-50 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-blue-700 ring-1 ring-inset ring-blue-200">
                   ABES Cloud
                 </span>
               </div>
               <p className="text-[11px] text-slate-500 hidden sm:block">
-                Service-Model &amp; Cost Advisor
+                Cloud Economics &amp; Scaling Advisor
               </p>
             </div>
           </Link>

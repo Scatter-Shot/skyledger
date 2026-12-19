@@ -5,8 +5,8 @@
   <!-- Header -->
   <rect x="0" y="0" width="1200" height="84" fill="#0f172a"/>
   <rect x="0" y="80" width="1200" height="4" fill="#2563eb"/>
-  <text x="40" y="39" fill="#ffffff" font-size="24" font-weight="700">CloudWise — Technical Architecture Diagram</text>
-  <text x="40" y="63" fill="#cbd5e1" font-size="13">Problem 2 · Fundamental Cloud Computing (25VA302) · ABES Engineering College · 100% Free-Tier Stateless Stack</text>
+  <text x="40" y="39" fill="#ffffff" font-size="24" font-weight="700">SkyLedger — Technical Architecture Diagram</text>
+  <text x="40" y="63" fill="#cbd5e1" font-size="13">Problem 2: CloudWise · Fundamental Cloud Computing (25VA302) · ABES Engineering College · 100% Free-Tier Stateless Stack</text>
   <rect x="965" y="25" width="195" height="34" rx="17" fill="#065f46" stroke="#34d399" stroke-width="1.5"/>
   <text x="1062" y="47" fill="#ecfdf5" font-size="12" font-weight="700" text-anchor="middle">ZERO CARD · FREE TIER</text>
 

@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic";
 
 /**
  * Optional AI Bonus: POST /api/parse-workload
- * Turns a plain-English workload description into structured CloudWise form inputs.
+ * Turns a plain-English workload description into structured SkyLedger form inputs.
  */
 export async function POST(request: Request) {
   let body: unknown;

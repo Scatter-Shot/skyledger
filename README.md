@@ -1,8 +1,8 @@
-# CloudWise — ABES Cloud Service-Model & Cost Advisor
+# SkyLedger — Cloud Economics & Scaling Advisor
 
 ## 1. Project Overview
 
-- **Project Name:** CloudWise
+- **Project Name:** SkyLedger
 - **Student Name:** Varun Kumar Kaushik
 - **University Roll Number:** `2500320101302`
 - **Problem Chosen:** Problem 2 — CloudWise (`25VA302` Fundamental Cloud Computing)
@@ -28,7 +28,7 @@ Changing any parameter in `src/config/cloudConfig.ts` and redeploying updates ev
 
 ## 3. Technical Architecture
 
-![CloudWise Architecture Diagram](./docs/architecture.png)
+![SkyLedger Architecture Diagram](./docs/architecture.png)
 
 *(Vector source also included at [`docs/architecture.svg`](./docs/architecture.svg).)*
 
@@ -36,7 +36,7 @@ Changing any parameter in `src/config/cloudConfig.ts` and redeploying updates ev
 | --- | --- | --- | --- |
 | **Frontend (UI)** | Next.js App Router + React + Tailwind + Recharts on **Vercel Hobby** | **PaaS** | Zero server patching, automatic HTTPS/CDN, instant git deploys, free tier with zero card. |
 | **Backend (API)** | Next.js API Route Handlers (`/api/*`, `/health`) as **Vercel Serverless Functions** | **PaaS (FaaS)** | Scales automatically to zero when idle and bursts concurrently on traffic spikes; stateless design. |
-| **Database** | **Neon Free** (or **Supabase Free**) Serverless **PostgreSQL** (`scenarios` table) | **PaaS (DBaaS)** | Managed persistent storage for shareable `/scenario/{id}` links; survives redeploys and restarts. |
+| **Database** | **Neon Free** Serverless **PostgreSQL 18** (`cloudwise`, AWS Singapore, `scenarios` table) | **PaaS (DBaaS)** | Managed persistent storage for shareable `/scenario/{id}` links; survives redeploys and restarts. |
 | **Object Storage** | Not needed (PDF reports are generated client-side via `jsPDF`) | — | Keeps deployment zero-cost and removes unnecessary cloud storage dependencies. |
 | **Optional AI Parser** | **Hugging Face Inference API** (card-free token) with deterministic local NLP fallback | **SaaS / API** | Converts plain-English workload descriptions into structured form values cleanly. |
 | **Source Control & CI/CD** | **GitHub** (public repository connected to Vercel) | **SaaS** | Steady commit history, automatic preview/production builds, commit SHA injected into `/health`. |
@@ -45,10 +45,10 @@ Changing any parameter in `src/config/cloudConfig.ts` and redeploying updates ev
 
 ## 4. Proof of Zero Cost
 
-Every service used in CloudWise runs strictly on a **free plan**:
+Every service used in SkyLedger runs strictly on a **free plan**:
 
 - **Vercel Hobby Plan:** Free tier (100 GB bandwidth, 100 GB-hrs serverless functions, 100,000 invocations/mo; pauses at limit, never billed).
-- **Neon Free (or Supabase Free) Postgres:** Free tier (Neon: 1 GB storage, 100 compute-hours, scales to zero after 5 min idle).
+- **Neon Free Postgres (`cloudwise`, AWS Singapore):** Free tier (1 GB storage, 100 compute-hours, scales to zero after 5 min idle).
 - **GitHub Free:** Public repository, zero cost.
 - **Hugging Face Free Inference API (optional):** Card-free token only; local rule-based NLP fallback runs at zero cost if no token is set.
 
@@ -58,7 +58,7 @@ Every service used in CloudWise runs strictly on a **free plan**:
 
 ## 5. Scaling to 800 Users
 
-If all 800 students open CloudWise simultaneously:
+If all 800 students open SkyLedger simultaneously:
 
 1. **What stays fast:** Static UI assets (HTML/CSS/JS bundles) are cached and served globally from Vercel's CDN edge network. Calculations for the estimator run directly inside the browser (zero backend load while tweaking sliders or traffic curves).
 2. **What fails first:** Simultaneous `POST /api/scenarios` or `GET /scenario/{id}` bursts hit the **PostgreSQL connection pool limit** on Neon/Supabase Free tier (`max_connections` / cold-start latency when waking from scale-to-zero after 5 minutes idle). Secondary risk: `POST /api/parse-workload` hitting Hugging Face free-tier rate limits (gracefully mitigated by our automatic local NLP fallback).
@@ -74,8 +74,8 @@ If all 800 students open CloudWise simultaneously:
 ### Run Locally
 
 ```bash
-git clone https://github.com/Scatter-Shot/cloudwise.git
-cd cloudwise
+git clone https://github.com/Scatter-Shot/skyledger.git
+cd skyledger
 npm install
 cp .env.example .env.local
 # Fill in DATABASE_URL and ROLL_NO in .env.local
@@ -113,7 +113,7 @@ Open `http://localhost:3000`.
 #### Example: `POST /api/estimate`
 
 ```bash
-curl -X POST https://<YOUR-LIVE-URL>/api/estimate \
+curl -X POST https://cloudwise-mu.vercel.app/api/estimate \
   -H "Content-Type: application/json" \
   -d '{
     "name": "CampusBites",
@@ -133,9 +133,9 @@ Returns JSON containing `recommendation`, `costComparison` (on-demand IaaS, rese
 
 ## 7. Important Links
 
-- **Live Demo:** `[PENDING DEPLOYMENT URL]`
-- **Health Endpoint:** `[PENDING DEPLOYMENT URL]/health`
-- **Public GitHub Repository:** https://github.com/Scatter-Shot/cloudwise
+- **Live Demo:** https://cloudwise-mu.vercel.app
+- **Health Endpoint:** https://cloudwise-mu.vercel.app/health
+- **Public GitHub Repository:** https://github.com/Scatter-Shot/skyledger
 - **Demo Video (2–3 min):** `[PENDING UNLISTED YOUTUBE OR DRIVE URL]`
 
 ---

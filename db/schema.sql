@@ -1,4 +1,4 @@
--- CloudWise — PostgreSQL schema (works on Neon Free and Supabase Free)
+-- SkyLedger — PostgreSQL schema (works on Neon Free and Supabase Free)
 -- The app also executes CREATE TABLE IF NOT EXISTS automatically on first query.
 
 CREATE TABLE IF NOT EXISTS scenarios (

@@ -5,8 +5,8 @@ export function Footer() {
     <footer className="border-t border-slate-200 bg-white mt-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-500">
         <div>
-          <span className="font-semibold text-slate-700">CloudWise</span> ·
-          Cloud Hackathon 2026 (Problem 2 · 25VA302) · ABES Engineering College,
+          <span className="font-semibold text-slate-700">SkyLedger</span> ·
+          Cloud Hackathon 2026 (Problem 2: CloudWise · 25VA302) · ABES Engineering College,
           Ghaziabad
         </div>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1">

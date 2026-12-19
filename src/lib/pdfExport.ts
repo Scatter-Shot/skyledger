@@ -23,7 +23,7 @@ export function exportScenarioPdf(estimate: EstimateResult, scenarioUrl?: string
   doc.setTextColor(255, 255, 255);
   doc.setFont("helvetica", "bold");
   doc.setFontSize(18);
-  doc.text("CloudWise — Scenario Cost Report", 14, 14);
+  doc.text("SkyLedger — Scenario Cost Report", 14, 14);
   doc.setFont("helvetica", "normal");
   doc.setFontSize(9.5);
   doc.setTextColor(203, 213, 225);
@@ -215,7 +215,7 @@ export function exportScenarioPdf(estimate: EstimateResult, scenarioUrl?: string
     doc.setFontSize(8);
     doc.setTextColor(100, 116, 139);
     doc.text(
-      `CloudWise · Fundamental Cloud Computing (25VA302) · ABES Engineering College · Page ${i} of ${pageCount}`,
+      `SkyLedger (Problem 2: CloudWise) · 25VA302 · ABES Engineering College · Page ${i} of ${pageCount}`,
       14,
       290
     );
@@ -225,5 +225,5 @@ export function exportScenarioPdf(estimate: EstimateResult, scenarioUrl?: string
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
-  doc.save(`cloudwise-report-${slug || "scenario"}.pdf`);
+  doc.save(`skyledger-report-${slug || "scenario"}.pdf`);
 }

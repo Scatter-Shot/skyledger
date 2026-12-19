@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CloudWise — ABES Cloud Service-Model & Cost Advisor",
+  title: "SkyLedger — Cloud Economics & Scaling Advisor",
   description:
-    "Interactive cloud advisor that recommends IaaS, PaaS, or SaaS and deployment models, compares monthly ABES Cloud costs, and simulates 24-hour elastic scaling.",
+    "Interactive cloud advisor (Problem 2: CloudWise) that recommends IaaS, PaaS, or SaaS and deployment models, compares monthly ABES Cloud costs, and simulates 24-hour elastic scaling.",
 };
 
 export default function RootLayout({

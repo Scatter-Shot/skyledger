@@ -12,7 +12,7 @@ const DEFAULT_MODEL =
 
 /**
  * Optional AI Bonus:
- * Converts a plain-English workload description into structured CloudWise inputs.
+ * Converts a plain-English workload description into structured SkyLedger inputs.
  * Uses Hugging Face Inference API when HF_API_TOKEN is set (free tier, no card).
  * Gracefully falls back to a deterministic rule-based NLP parser so the feature
  * always works cleanly offline or without an API token.
@@ -26,7 +26,7 @@ export async function parsePlainEnglishWorkload(
       const hfResult = await callHuggingFace(prompt, token);
       if (hfResult) return hfResult;
     } catch (err) {
-      console.warn("[CloudWise] HF parse failed, using fallback parser:", err);
+      console.warn("[SkyLedger] HF parse failed, using fallback parser:", err);
     }
   }
   return ruleBasedParse(prompt);

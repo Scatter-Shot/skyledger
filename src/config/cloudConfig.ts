@@ -1,5 +1,5 @@
 /**
- * CloudWise — Single Source of Truth for ALL System Parameters & ABES Cloud Rate Card
+ * SkyLedger — Single Source of Truth for ALL System Parameters & ABES Cloud Rate Card
  * ---------------------------------------------------------------------------------
  * Problem 2: CloudWise (Fundamental Cloud Computing · 25VA302)
  * Edit values here and redeploy — every chart, API response, recommendation rule,
@@ -9,8 +9,8 @@
  */
 
 export const PROJECT_META = {
-  name: "CloudWise",
-  subtitle: "ABES Cloud Service-Model & Cost Advisor",
+  name: "SkyLedger",
+  subtitle: "Cloud Economics & Scaling Advisor",
   course: "Fundamental Cloud Computing (25VA302)",
   problemNumber: 2,
   problemName: "CloudWise",

@@ -1,5 +1,5 @@
 /**
- * Sanity & math verification script for CloudWise engine.
+ * Sanity & math verification script for SkyLedger engine.
  * Run with: npx tsx scripts/verify-engine.ts (or node --experimental-strip-types)
  */
 import assert from "node:assert/strict";
@@ -105,4 +105,4 @@ assert.ok(
 const edtech = evaluateWorkload(WORKLOAD_TEMPLATES[2].workload);
 assert.equal(edtech.recommendation.serviceModel, "IaaS");
 
-console.log("\nALL CLOUDWISE ENGINE VERIFICATION CHECKS PASSED!");
+console.log("\nALL SKYLEDGER ENGINE VERIFICATION CHECKS PASSED!");

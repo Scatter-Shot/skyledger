@@ -470,7 +470,7 @@ function buildRecommendation(
 }
 
 /**
- * Main entry point: runs ALL CloudWise calculations from one WorkloadInput.
+ * Main entry point: runs ALL SkyLedger calculations from one WorkloadInput.
  */
 export function evaluateWorkload(workload: WorkloadInput): EstimateResult {
   const { daysPerMonth, hoursPerMonth, targetUtilisation, minInstances, scaleUpDelayHours } =

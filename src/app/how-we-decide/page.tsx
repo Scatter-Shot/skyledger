@@ -21,7 +21,7 @@ export default function HowWeDecidePage() {
             How We Decide
           </h1>
           <p className="text-sm text-slate-600 mt-1">
-            Every recommendation rule, formula, system parameter, and ABES Cloud price used by CloudWise — read directly from{" "}
+            Every recommendation rule, formula, system parameter, and ABES Cloud price used by SkyLedger — read directly from{" "}
             <code className="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-xs">
               src/config/cloudConfig.ts
             </code>{" "}
