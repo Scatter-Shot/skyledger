@@ -14,8 +14,8 @@ export const PROJECT_META = {
   course: "Fundamental Cloud Computing (25VA302)",
   problemNumber: 2,
   problemName: "CloudWise",
-  // Set ROLL_NO in environment variables on Vercel (falls back to placeholder until configured)
-  defaultRollNo: "SET_ROLL_NO_IN_ENV",
+  // Set ROLL_NO in environment variables on Vercel (falls back to configured roll number)
+  defaultRollNo: "2500320101302",
   institution: "ABES Engineering College, Ghaziabad",
 } as const;
 

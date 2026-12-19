@@ -3,8 +3,8 @@
 ## 1. Project Overview
 
 - **Project Name:** CloudWise
-- **Student Name:** `[YOUR FULL NAME]`
-- **University Roll Number:** `[YOUR ROLL NUMBER]`
+- **Student Name:** Varun Kumar Kaushik
+- **University Roll Number:** `2500320101302`
 - **Problem Chosen:** Problem 2 — CloudWise (`25VA302` Fundamental Cloud Computing)
 - **Summary:** Cloud advisor recommending service/deployment models, monthly costs, and elastic scaling for startups. *(13 words)*
 
