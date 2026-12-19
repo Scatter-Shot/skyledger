@@ -136,7 +136,7 @@ Returns JSON containing `recommendation`, `costComparison` (on-demand IaaS, rese
 - **Live Demo:** https://skyledger-abes.vercel.app
 - **Health Endpoint:** https://skyledger-abes.vercel.app/health
 - **Public GitHub Repository:** https://github.com/Scatter-Shot/skyledger
-- **Demo Video (2–3 min):** `[PENDING UNLISTED YOUTUBE OR DRIVE URL]`
+- **Demo Video (2–3 min):** https://drive.google.com/file/d/1DL1BOmLPfArCb75M_dj39lN4U2oOxg4P/view?usp=sharing
 
 ---
 
